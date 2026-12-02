@@ -1,0 +1,13 @@
+reporting_country,material,year,supplier_country,import_tonnes,domestic_extraction_tonnes
+Germany,Lithium,2024,Chile,4200,100
+Germany,Lithium,2024,Australia,3100,100
+Germany,Lithium,2024,Argentina,1700,100
+Germany,Graphite,2024,China,6500,500
+Germany,Graphite,2024,Mozambique,2500,500
+Germany,Graphite,2024,Brazil,1000,500
+France,Lithium,2024,Chile,2800,200
+France,Lithium,2024,Australia,2200,200
+France,Lithium,2024,Argentina,1000,200
+France,Graphite,2024,China,5000,800
+France,Graphite,2024,Mozambique,1500,800
+France,Graphite,2024,Brazil,1500,800
